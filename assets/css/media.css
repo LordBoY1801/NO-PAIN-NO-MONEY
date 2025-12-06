@@ -1,0 +1,62 @@
+@media only screen and (max-width: 992px) {
+  .navContainer div img {
+    display: none;
+  }
+
+  .navSearchContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .searchInput {
+    width: 100%;
+  }
+
+  .firstSection ul {
+    justify-content: center;
+  }
+
+  .hamburger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hamburger img {
+    width: 50px;
+  }
+
+  .secondSection div ul {
+    display: none;
+  }
+
+  .aboutTeam > ul > li > div:first-child {
+    background-position-y: center;
+  }
+
+  .faqFooter > div {
+    padding: 0 40px;
+    max-width: 100%;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .headerContainer {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .leftPart,
+  .rightPart {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navSearchContainer {
+    margin: 50px 0 20px 0;
+  }
+}

@@ -1,0 +1,68 @@
+.thankYouMainContainer {
+  display: flex;
+  justify-content: space-between;
+}
+
+ul.thankYouLinks {
+  display: flex;
+  align-items: center;
+}
+
+ul.thankYouLinks > li {
+  display: flex;
+  align-items: center;
+}
+
+ul.thankYouLinks > li:not(:last-child)::after {
+  content: url("../image/icon/arrow.png");
+  margin: 0 7.5px;
+}
+
+ul.thankYouLinks > li > a {
+  color: #474747;
+  font: 600 12px var(--mainFont);
+}
+
+ul.thankYouLinks > li:last-child > a {
+  color: #b8b8b8;
+  font-weight: 500;
+}
+
+.thankYouLinksContainer {
+  padding-top: 23px;
+}
+
+.thankYouContent {
+  margin-top: 105px;
+}
+
+.thankYouContent > div:nth-child(1) > p {
+  font: 600 36px var(--mainFont);
+  margin-bottom: 16px;
+}
+
+.thankYouContent > div:nth-child(2) > p {
+  font: 400 18px var(--mainFont);
+  margin-bottom: 22px;
+}
+
+.thankYouContent > div:nth-child(3) > button {
+  display: flex;
+  gap: 10px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background-color: var(--mainColor);
+  border: none;
+  height: 36px;
+  align-items: center;
+  transition: all 0.5s;
+}
+
+.thankYouContent > div:nth-child(3) > button > div:last-child > p {
+  color: white;
+  font: 600 16px var(--mainFont);
+}
+
+.thankYouContent > div:nth-child(3) > button:hover {
+  background-color: #84620e;
+}

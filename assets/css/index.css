@@ -1,0 +1,114 @@
+.faqFooter {
+  background-color: var(--mainColor);
+  padding: 34px 0px;
+  margin-top: 200px;
+}
+
+.faqFooter > div > div:first-child {
+  display: flex;
+  justify-content: space-between;
+}
+
+.faqFooter > div > div:last-child {
+  display: flex;
+  justify-content: center;
+  color: #b38304;
+  margin-top: 40px;
+}
+
+.faqFooter > div > div:nth-child(2) {
+  margin-top: 100px;
+}
+
+.faqFooter > div > div:last-child a {
+  color: #b38304;
+}
+
+.footerLinksTitle p {
+  color: #312402;
+  font: 600 20px var(--mainFont);
+}
+
+.faqFooter ul li a {
+  color: #785801;
+  font: 300 14px var(--mainFont);
+}
+
+.faqLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 12px;
+}
+
+.faqLinksLast {
+  gap: 14px;
+}
+
+.hamisinabax {
+  margin-top: 14px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.hamisinabax button {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  color: #312402;
+  font: 500 14px var(--mainFont);
+}
+
+.hamisinabax img {
+  margin-top: 2px;
+}
+
+.socialLinks {
+  margin-top: 30px;
+}
+
+.socialLinks ul {
+  display: flex;
+  gap: 24px;
+}
+
+nav {
+  box-shadow: 0px 2px 4px 0px #6969691f;
+}
+
+.titleHomePage {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 38px;
+}
+
+.titleHomePage > div:last-child > p {
+  color: #111827;
+  font: 600 32px var(--mainFont);
+}
+
+/* --------------------------------- GRID --------------------------------- */
+.aboutPartners ul {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 38px 24px;
+}
+
+.aboutPartners ul li {
+  grid-column: span 4;
+  box-shadow: 0px 0px 14px 0px #0033440f;
+  height: 167px;
+}
+
+.aboutPartners ul li a {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.partnersSection {
+  margin-bottom: 100px;
+}

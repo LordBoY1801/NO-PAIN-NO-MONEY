@@ -1,0 +1,312 @@
+.headerTeam {
+  padding: 14px 0 20px 0;
+}
+
+.leftPart {
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.leftPart div {
+  box-shadow: 0px 0px 4px #0000001f;
+  border-radius: 8px;
+}
+
+.leftPart div button {
+  background-color: transparent;
+  padding: 10px;
+  border: 1px solid black;
+}
+
+.leftPart div:first-child button {
+  border: 1px solid var(--mainColor);
+  border-radius: 8px;
+  color: var(--mainColor);
+  transition: all 0.5s;
+}
+
+.leftPart div:last-child button {
+  border-radius: 8px;
+  color: black;
+  border-left: none;
+  transition: all 0.5s;
+}
+
+.rightPart {
+  display: flex;
+  justify-content: end;
+  gap: 58px;
+}
+
+.rightPart div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.leftPart div:first-child button:hover,
+.leftPart div:last-child button:hover {
+  color: red;
+  border: 1px solid red;
+}
+
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.navContainer > div:last-child {
+  display: flex;
+  align-items: center;
+}
+
+.navContainer > div:last-child > div:first-child {
+  display: flex;
+  align-items: center;
+}
+
+.navigationElements {
+  display: flex;
+}
+
+.navigationElements > div:first-child > ul {
+  display: flex;
+  align-items: center;
+}
+
+.navigationElements > div:last-child {
+  display: flex;
+  align-items: center;
+}
+
+.navigationElements > div:last-child button {
+  display: flex;
+  align-items: center;
+}
+
+.searchInput input {
+  background-color: transparent;
+  border: none;
+  width: 120px;
+}
+
+.searchInput input:focus-visible {
+  background-color: transparent;
+  border: none !important;
+  outline: none !important;
+}
+
+.searchInput {
+  border: 1px solid #f3f3f3;
+  width: 200px;
+  border-radius: 8px;
+  height: 36px;
+}
+
+.searchInput > div:first-child {
+  margin-left: 16px;
+  margin-right: 16px;
+}
+
+.firstSection > div > ul {
+  display: flex;
+  align-items: center;
+}
+
+.firstSection {
+  margin-top: 23px;
+}
+
+.firstSection > div > ul > li {
+  display: flex;
+  align-items: center;
+}
+
+.firstSection > div > ul > li:not(:last-child)::after {
+  content: url("../image/icon/arrow.png");
+  margin: 0 7.5px;
+}
+
+.firstSection > div > ul > li > a {
+  color: #474747;
+  font: 600 12px var(--mainFont);
+}
+
+.firstSection > div > ul > li:last-child > a {
+  color: #b8b8b8;
+  font-weight: 500;
+}
+
+.secondSection {
+  margin-top: 34px;
+}
+
+.secondSection ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.secondSection ul li a {
+  color: #343434;
+  font: 600 16px var(--mainFont);
+  padding: 10px;
+  transition: all 0.5s;
+}
+
+/* .secondSection ul li:nth-child(5) a {
+  color: var(--mainColor);
+  border-bottom: 1px solid var(--mainColor);
+} */
+
+.secondSection ul li a:hover {
+  color: var(--mainColor);
+  border-bottom: 1px solid var(--mainColor);
+}
+
+.navigationElements > div:first-child {
+  display: flex;
+  align-items: center;
+}
+
+.navigationElements > div:first-child > ul {
+  display: flex;
+  gap: 22px;
+}
+
+.navigationElements > div:first-child ul li a {
+  font: 500 14px var(--mainFont);
+}
+
+.bookACall button {
+  background-color: var(--mainColor);
+  border: none;
+  padding: 4px 10px;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  height: 36px;
+}
+
+.bookACall button > div:last-child p {
+  color: white;
+  font: 600 16px var(--mainFont);
+}
+
+.aboutTeam > ul > li > div:first-child a {
+  width: 100%;
+}
+
+.aboutTeam > ul > li > div:first-child a img {
+  width: 100%;
+}
+
+.aboutTeam > ul > li > div:first-child a {
+  display: flex;
+  justify-content: center;
+}
+
+.teamSection {
+  margin-top: 38px;
+}
+
+.teamTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 37px;
+}
+
+.teamTitle div:last-child p {
+  font: 600 32px var(--mainFont);
+  color: #111827;
+}
+
+.aboutTeam > ul > li {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.aboutTeam > ul > li > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.aboutTeam > ul > li > div:last-child > div:first-child h2 {
+  font: 500 20px var(--mainFont);
+  color: #111827;
+}
+
+.aboutTeam > ul > li > div:last-child > div:last-child p {
+  font: 400 16px var(--mainFont);
+  color: #4c4c4c;
+}
+
+.aboutTeam > ul > li {
+  margin-bottom: 38px;
+}
+
+.aboutImage {
+  border: 1px solid #e4e4e4;
+  border-radius: 8px;
+}
+
+.aboutTeam > ul > li > div:first-child {
+  background-position-y: 78px;
+  background-position-x: right;
+  background-size: 50%;
+}
+
+.aboutTeam > ul > li:nth-child(3n + 1) > div:first-child {
+  background-image: url("../image/decor.svg");
+  background-repeat: no-repeat;
+}
+
+.aboutTeam > ul > li:nth-child(3n + 2) > div:first-child {
+  background-image: url("../image/decor.svg");
+  background-repeat: repeat-x;
+}
+
+.aboutTeam > ul > li:nth-child(3n + 3) > div:first-child {
+  background-image: url("../image/decor.svg");
+  background-position-x: left;
+  background-repeat: no-repeat;
+}
+
+.aboutTeam > ul > li:nth-child(3) > div:first-child {
+  background-image: url("../image/decor2.svg");
+}
+
+.teamSelectedLink {
+  color: var(--mainColor) !important;
+  border-bottom: 1px solid var(--mainColor);
+}
+
+.fixedBox {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.fixedBox > header {
+  background-color: rgba(255, 255, 255, 0.826);
+}
+
+.navContainer {
+  margin-top: 76.4px;
+}
+
+.navSearchContainer {
+  display: flex;
+  gap: 95px;
+}
+
+.hamburger {
+  display: none;
+}
